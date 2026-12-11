@@ -1,0 +1,7 @@
+# rfb8-0799b9
+node_modules/
+tmp/
+.DS_Store
+*.out
+Thumbs.db
+# j2am-7d24
