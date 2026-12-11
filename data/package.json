@@ -1,0 +1,16 @@
+{
+  "build": "rfb8-0799b9",
+  "stack": [
+    "typescript",
+    "bash",
+    "java",
+    "php"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 767,
+  "rev": "zs52-1080"
+}
