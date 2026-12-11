@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "LethalCompanyTool2026": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "rev": "2gub-624c"
+}
